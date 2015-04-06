@@ -18,6 +18,8 @@ While branches are the parent of markets and events, there will only be one bran
 
 The market view will be the heart of this app and contain components like current percentage, price history graph, current price and volume, buy/sell, holdings and user commenting.
 
+It's likely that the most common (at least at first) markets will be binary and the initial market trading UI should probably focus on this type.  It's likely that markets with many states will be need to be treated in a significantly different manner that may warrant a different page-type entirely.
+
 Adding markets and events will be implemented as modal dialogs from the relevant view.
 
 Reporting will show, at a glance, all the events a user needs to report/vote on.  It should reveal as much metadata about the events as comfortable to the viewport, with further details available in 0-1 clicks.
