@@ -41,13 +41,13 @@ The maturation date field is displayed once for the whole market, and is saved f
 
 ### Market Detail
 
-The market detail view is the heart of this app and contains components like current percentage, price history graph, current price and volume, buy/sell, holdings and user commenting. Price information is charted for each event in the market, and the events are listed with their price of the "yes" outcome, volume and respective color in the charts. The events link to their detail pages.
+The market detail view is the heart of this app and contains components like current percentage, price history graph, current price and volume, holdings and user commenting. Price information is charted for each event in the market, and the events are listed with their price of the "yes" outcome, volume and respective color in the charts. The events link to their detail pages.
 
 It's likely that the most common markets in the early days will be binary markets, so the initial market trading UI focuses on this type. Markets with many states will be need to be treated in a significantly different manner that may warrant a different page-type entirely.
 
 ### Event Detail
 
-The event detail page pares down the market detail page to display most of the same information, but only for one event.
+The event detail page pares down the market detail page to display most of the same information, but only for one event. Buying and selling of events happens on this page.
 
 ### No Event List
 
