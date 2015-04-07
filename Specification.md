@@ -39,6 +39,8 @@ The add market screen displays the fields needed to create a market, and allows 
 
 The maturation date field is displayed once for the whole market, and is saved for each event.
 
+The maturation date for a whole market is obtained via the market's tradingPeriod. The trading period is the same as the last expiring event expiration date in the market. Once reporting has begun for that period, users can no longer buy/sell shares in that market.
+
 ### Market Detail
 
 The market detail view is the heart of this app and contains components like current percentage, price history graph, current price and volume, holdings and user commenting. Price information is charted for each event in the market, and the events are listed with their price of the "yes" outcome, volume and respective color in the charts. The events link to their detail pages.
@@ -47,7 +49,7 @@ It's likely that the most common markets in the early days will be binary market
 
 ### Event Detail
 
-The event detail page pares down the market detail page to display most of the same information, but only for one event. Buying and selling of events happens on this page.
+The event detail page pares down the market detail page to display most of the same information, but only for one event. 
 
 ### No Event List
 
@@ -61,9 +63,9 @@ Users can send reputation to other accounts from the holdings page.
 
 ### Ballots
 
-Ballots show, at a glance, all the events a reporter needs to vote on. It shows the most useful information for reporters (particularly the highest priced outcome), and should link to the market detail page for the given event. Reporters indicate their vote for each event, then click a "cast ballot" button. The encrypts the ballot and broadcasts it to the network.
+Ballots show, at a glance, all the events a reporter needs to vote on. It shows the most useful information for reporters (particularly the highest priced outcome), and should link to the market detail page for the given event. Reporters indicate their vote for each event, then click a "cast ballot" button. Then hashes the ballot and salt and broadcasts it to the network.
 
-If a quorum has been reached and the reporting period is over, the client automatically decrypts and broadcasts the users ballot. When there's a use case for making that process manual, we'll add a way to disable automatic ballot broadcasting.
+If a quorum has been reached and the reporting period is over, the client automatically broadcasts the users salt and ballot. When there's a use case for making that process manual, we'll add a way to disable automatic ballot broadcasting.
 
 ### Tour + Demo
 
@@ -75,4 +77,3 @@ Key points:
 * Augur runs on a token called Reputation. The system figures out which outcomes actually happened by letting reporters—people who own Reputation tokens—vote on what happened. The more Reputation you have, the more your vote counts. Half of the trading fees are allocated to reporters who vote accurately by the amount of Reputation tokens they own.
 * Market makers create new events to trade, and keep the markets trading smoothly by providing a deposit to smooth out unbalanced trades in a market. They are rewarded with the other half of the trading fees.
 * Start trading, reporting, and making markets today! Let's forecast the future together.
-
