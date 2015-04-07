@@ -4,7 +4,7 @@ Concepts
 ========
 
 * Event: A future event with outcomes to (optionally) be predicted.  
-* Market: A grouping of events that are typically mutually exclusive. Grouping them makes it easier to see associated events, and allows each event to share the liquidity provided by the market creator's deposit. Traders purchase a given state of the market. 
+* Market: A grouping of events that are typically mutually exclusive. Grouping them makes it easier to see associated events, and allows each event to share the liquidity provided by the market creator's deposit. Traders purchase a given state of the market. An election market might have events "Hillary Clinton wins the 2016 Presidential Election" and "Unemployment by the end of 2016 will be below 5%." Then users could see the correlation between unemployment rates if Hillary were or weren't elected.
 * Branch: Each "branch" in Augur has its own markets, events and reputation balances. If someone creates a Football branch, reporters who don't report on the outcomes of its events will only lose reputation in the Football branch, not in the General or any other branch. This allows the system to scale without requiring reporters to verify every single event.
 * Period: The amount of time between votes on a given branch.
 * Ballot: Each voting period, reporters are presented with a ballot of matured decisions to vote on.
