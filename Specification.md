@@ -55,7 +55,7 @@ Until there's a use case for a list of all of the events in a branch, we'll leav
 
 ### Holdings
 
-The holdings page displays a list of event outcomes with the number of shares held, their current price, and the current total value of the user's holdings of a given outcome. It also displays the total value of all held event outcomes.
+The holdings page displays a list of event outcomes with the number of shares held, their current price, and the current total value of the user's holdings of a given outcome. It also displays the total value of all held event outcomes. Each outcome links to its corresponding event detail page, where the user can buy and sell shares.
 
 ### Ballots
 
