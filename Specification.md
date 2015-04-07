@@ -35,7 +35,7 @@ Above the list is a button to add a new market.
 
 ### Add Market + Events
 
-The add market screen displays the fields needed to create a market, and allows for the creation of events inline. There's no use case for creating events without putting them in a market.
+The add market screen displays the fields needed to create a market, and allows for the creation of events inline. 
 
 The maturation date field is displayed once for the whole market, and is saved for each event.
 
