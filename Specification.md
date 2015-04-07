@@ -57,6 +57,8 @@ Until there's a use case for a list of all of the events in a branch, we'll leav
 
 The holdings page displays a list of event outcomes with the number of shares held, their current price, and the current total value of the user's holdings of a given outcome. It also displays the total value of all held event outcomes. Each outcome links to its corresponding event detail page, where the user can buy and sell shares.
 
+Users can send reputation to other accounts from the holdings page.
+
 ### Ballots
 
 Ballots show, at a glance, all the events a reporter needs to vote on. It shows the most useful information for reporters (particularly the highest priced outcome), and should link to the market detail page for the given event. Reporters indicate their vote for each event, then click a "cast ballot" button. The encrypts the ballot and broadcasts it to the network.
