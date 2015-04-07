@@ -53,6 +53,10 @@ The event detail page pares down the market detail page to display most of the s
 
 Until there's a use case for a list of all of the events in a branch, we'll leave this out. The market detail page functions as a per-market event list.
 
+### Holdings
+
+The holdings page displays a list of event outcomes with the number of shares held, their current price, and the current total value of the user's holdings of a given outcome. It also displays the total value of all held event outcomes.
+
 ### Ballots
 
 Ballots show, at a glance, all the events a reporter needs to vote on. It shows the most useful information for reporters (particularly the highest priced outcome), and should link to the market detail page for the given event. Reporters indicate their vote for each event, then click a "cast ballot" button. The encrypts the ballot and broadcasts it to the network.
