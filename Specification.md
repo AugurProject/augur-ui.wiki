@@ -14,7 +14,7 @@ Personas
 
 **Traders** want to purchase outcomes in markets that are currently active.
 
-**Market Makers** want to create new markets and events to make a profit from trading fees.
+**Market Authors** want to create new markets and events to make a profit from trading fees.
 
 **Reporters** want to cast their ballot on outcomes of closed markets to make a profit from their trading fees.
 
@@ -25,7 +25,7 @@ All views should are responsive and mobile-friendly.
 
 ### Branches
 
-While branches are the parent of markets and events, there will only be one branch in the initial implementations of this PM. The UI excludes branches in the interim.
+While branches are the parent of markets, there will only be one branch in the initial implementations of this PM. The UI excludes branches in the interim.
 
 ### Market List
 
@@ -75,5 +75,5 @@ Key points:
 
 * Augur is a decentralized prediction market platform that forecasts future events by letting people like you trade shares of future outcomes.
 * Augur runs on a token called Reputation. The system figures out which outcomes actually happened by letting reporters—people who own Reputation tokens—vote on what happened. The more Reputation you have, the more your vote counts. Half of the trading fees are allocated to reporters who vote accurately by the amount of Reputation tokens they own.
-* Market makers create new events to trade, and keep the markets trading smoothly by providing a deposit to smooth out unbalanced trades in a market. They are rewarded with the other half of the trading fees.
+* Market authors create new events to trade, and keep the markets trading smoothly by providing a deposit to smooth out unbalanced trades in a market. They are rewarded with the other half of the trading fees.
 * Start trading, reporting, and making markets today! Let's forecast the future together.
