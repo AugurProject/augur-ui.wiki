@@ -51,7 +51,7 @@ The markets the client creates will only have one event at first, so the market 
 
 ### No Event List
 
-It's rare to need a listing of events in a branch. Events can be created and reported on even if they aren't added to markets, which is useful for
+It's rare to need a listing of events in a branch. Most events will be in markets. However, events can be created and reported on even if they aren't added to markets, which is useful for third-party contracts that want to use reporters' decisions to get information about the outside world.
 
 ### Holdings
 
