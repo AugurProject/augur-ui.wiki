@@ -67,6 +67,8 @@ In the second half of the reporting period, the client automatically broadcasts 
 
 Voting deadlines are always clearly displayed. Reporters have half a period to submit their ballot hash. The ballot and salt must be submitted in the second half of the reporting period.
 
+(See also: [issue 23](https://github.com/AugurProject/augur-client/issues/23).)
+
 ### Tour + Demo
 
 On first launch, Augur explains itself to users. This is either a guided tour with tooltips that explain parts of the app, or a mobile-style app slideshow that explains the app with text and images. After the tour, users are prompted to enable demo mode if they don't have an Ethereum daemon running. Demo mode is also available from a menu so users can toggle over if the live data is too boring.
