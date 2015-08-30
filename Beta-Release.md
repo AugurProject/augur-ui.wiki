@@ -2,7 +2,7 @@
 
 If an effort to be live for the 2016 US Presidential Primaries, we're aiming to have a feature complete Augur by December 25, 2015.  Merry Christmas!
 
-### Client Automated Testing
+#### Client Automated Testing
 
 Using data/rpc fixtures, we'll implement an automated testing suite on the client to reduce regression.
 
