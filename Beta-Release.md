@@ -1,5 +1,5 @@
-# Augur Beta Release - December 25th, 2015
-## Merry Christmas!
+## Augur Beta Release - December 25th, 2015
+### Merry Christmas!
 
 Client Automated Testing
 
