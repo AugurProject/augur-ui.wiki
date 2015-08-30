@@ -1,26 +1,51 @@
 ## Augur Beta Release - December 25th, 2015
-### Merry Christmas!
 
-Client Automated Testing
+If an effort to be live for the 2016 US Presidential Primaries, we're aiming to have a feature complete Augur by December 25, 2015.  Merry Christmas!
 
-Categorical Markets
+- [ ] Client Automated Testing
 
-Scalar Markets
+Using data/rpc fixtures, we'll implement an automated testing suite on the client to reduce regression.
 
-Limit Orders
+- [ ] Categorical Markets
 
-Price History
+Going beyond just yes or no, we'll implement a the categorical market type that allows for more and custom outcomes.  
 
-Market Commenting
+- [ ] Scalar Markets
 
-Market Metadata
+Another market-type allowing for a range of possible outcomes.
 
-Market Searching and Sorting
+- [ ] Price History
 
-Market Load Optimizations
+What's trading anything without a pretty graph.
 
-Artificial Economy 
+- [ ] Market Commenting
 
-Stack Failure Tolerance
+Basic commenting on markets with support for up/down voting and flagging.
 
-Holdings Improvements
+- [ ] Market Metadata
+
+Due to cost of on-chain data, some of a markets less critical data will be stored in some off-chain, yet secure strategy. This is such things as a markets related resource URLs, a more detailed description, images, etc.
+
+- [ ] Market Searching and Sorting
+
+As the market population grows it'll become essential to be able to easily search for markets of interest and sort them by various properties.
+
+- [ ] Holdings Improvements
+
+At-a-glace improvement to a user holdings such as profit/loss, buy price, limit orders, etc.
+
+- [ ] Limit Orders
+
+You're welcome.
+
+- [ ] Market Load Optimizations
+
+As Augur scales in market population, the current loading of markets and their related data will become less practical.  We'll be exploring various strategies to overcome this.
+
+- [ ] Artificial Economy
+
+To better test the system without real money, we'll be deprecating unlimited faucets and implementing some form of an artificial economy with scarcity and incentives.
+
+- [ ] Stack Failure Tolerance
+
+We're building on top of a fairly complex stack that can fail in various ways especially in it's infancy.  The client should not make any assumptions and fail gracefully. 
