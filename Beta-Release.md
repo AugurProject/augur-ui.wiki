@@ -49,3 +49,7 @@ To better test the system without real money, we'll be deprecating unlimited fau
 #### Stack Failure Tolerance
 
 We're building on top of a fairly complex stack that can fail in various ways especially in it's infancy.  The client should not make any assumptions and fail gracefully. 
+
+#### User Documentation / Tutorial
+
+Similar to when you use gmail for the first time, walk a new user through what's possible on the platform.
