@@ -1,6 +1,4 @@
-## Augur Beta Release - December 25th, 2015
-
-In an effort to be live for the 2016 US Presidential Primaries, we're aiming to have a feature complete Augur by December 25, 2015.  Merry Christmas!
+## Augur Beta Release
 
 #### Client Automated Testing
 
