@@ -1,5 +1,7 @@
 ## Augur Beta Release
 
+*Note: updated info can be found on the [Beta milestone page](https://github.com/AugurProject/augur/milestones/Beta)!*
+
 #### Client Automated Testing
 
 Using data/rpc fixtures, we'll implement an automated testing suite on the client to reduce regression.
