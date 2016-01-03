@@ -1,4 +1,4 @@
-## Augur Beta Release
+## Beta Release
 
 *Note: updated info can be found on the [Beta milestone page](https://github.com/AugurProject/augur/milestones/Beta)!*
 
