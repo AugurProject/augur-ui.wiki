@@ -3,7 +3,7 @@
 *Note: updated info can be found on the [Beta milestone page](https://github.com/AugurProject/augur/milestones/Beta)!*
 
 ### In Progress
-- **Client Automated Testing:** Unit + integration tests in the client to make the random regressions stop.
+- **Client Automated Testing:** Unit + integration tests in the client.
 - **Market Metadata:** Due to cost of on-chain data, some of a market's less critical data will be stored in some off-chain, yet secure strategy. This is such things as a market's related resource URLs, a more detailed description, images, etc.
 - **Market Sorting:** As the number of markets increases it will be essential to be able to easily sort them.
 - **Holdings Improvements:** At-a-glance improvement to a user's holdings such as profit/loss, buy price, limit orders, etc.
