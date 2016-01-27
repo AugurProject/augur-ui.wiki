@@ -4,12 +4,12 @@
 
 ### In Progress
 - **Market Metadata:** Due to cost of on-chain data, some of a market's less critical data will be stored in some off-chain, yet secure strategy. This is such things as a market's related resource URLs, a more detailed description, images, etc.
-- **Market Sorting:** As the number of markets increases it will be essential to be able to easily sort them.
 - **Holdings Improvements:** At-a-glance improvement to a user's holdings such as profit/loss, buy price, limit orders, etc.
 - **User Documentation / Tutorial:** Similar to when you use gmail for the first time, interactively walk a new user through what's possible on the platform.
 - **Limit Orders:** Implement an order book and allow users to place limit orders (to be used along with the LS-LMSR automated market maker).
 
 ### Complete
+- **Market Sorting:** As the number of markets increases it will be essential to be able to easily sort them.
 - **Client Automated Testing:** Unit + integration tests in the client.
 - **Categorical Markets:** Multiple-choice markets (e.g., "Who will win the 2016 U.S. Presidential election?")
 - **Scalar Markets:** Numerical markets (e.g., "What will the high temperature be in December 2017 in San Francisco, CA?")
