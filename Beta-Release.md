@@ -9,13 +9,13 @@
 - **Limit Orders:** Implement an order book and allow users to place limit orders (to be used along with the LS-LMSR automated market maker).
 
 ### Complete
-- **Market Sorting:** As the number of markets increases it will be essential to be able to easily sort them.
 - **Client Automated Testing:** Unit + integration tests in the client.
 - **Categorical Markets:** Multiple-choice markets (e.g., "Who will win the 2016 U.S. Presidential election?")
 - **Scalar Markets:** Numerical markets (e.g., "What will the high temperature be in December 2017 in San Francisco, CA?")
 - **Price History:** Used Highcharts to implement market price history graphs.
 - **Market Commenting:** Commenting on markets. (May add up/down voting and flagging.)
 - **Market Searching:** As the number of markets increases it will be essential to be able to easily search for markets of interest.
+- **Market Sorting:** As the number of markets increases it will be essential to be able to easily sort them.
 - **Market Load Optimizations:** Implemented combined market getter methods on the [markets contract](https://github.com/AugurProject/augur-core/blob/master/src/data%20and%20api/markets.se).  This speeds up the initial market loading sufficiently for "regular webpage-like" speeds.
 - **Stack Failure Tolerance:** We're building on top of a fairly complex stack that can fail in various ways especially in it's infancy.  The client should not make any assumptions and fail gracefully. (Note: is it hubristic to say this is "complete"?  It's steadily improving, at any rate...)
 - **Artificial Economy:** To better test the system without real money, we have deprecated the cash/rep faucets.  In place of the faucets, we're allowing users to exchange (play) Ether for (play) cash, at a 1:1 exchange rate.
