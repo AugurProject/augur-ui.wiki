@@ -3,7 +3,6 @@
 *Note: updated info can be found on the [Beta milestone page](https://github.com/AugurProject/augur/milestones/Beta)!*
 
 ### In Progress
-- **Holdings Improvements:** At-a-glance improvement to a user's holdings such as profit/loss, buy price, etc.
 - **Tutorial:** Interactively walk new users through what's possible on the platform.
 - **Limit Orders:** Implement an order book and allow users to place limit orders (to be used along with the LS-LMSR automated market maker).
 
@@ -20,3 +19,4 @@
 - **Artificial Economy:** To better test the system without real money, we have deprecated the cash/rep faucets.  In place of the faucets, we're allowing users to exchange (play) Ether for (play) cash, at a 1:1 exchange rate.
 - **Market Metadata:** Due to cost of on-chain data, some of a market's less critical data will be stored off-chain (on IPFS). Presently, this includes related resource URLs, a more detailed description, and an image.
 - **User Documentation:** Documentation is at [docs.augur.net](http://docs.augur.net).
+- **Holdings Improvements:** At-a-glance improvement to a user's holdings such as profit/loss, buy price, etc.
