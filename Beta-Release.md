@@ -19,4 +19,5 @@
 - **Market Metadata:** Due to cost of on-chain data, some of a market's less critical data will be stored off-chain (on IPFS). Presently, this includes related resource URLs, a more detailed description, and an image.
 - **User Documentation:** Documentation is at [docs.augur.net](http://docs.augur.net).
 - **Holdings Improvements:** At-a-glance improvement to a user's holdings such as profit/loss, buy price, etc.
+- **Stop Orders:** Implement an order book and allow users to place stop orders (to be used along with the LS-LMSR automated market maker).
 - **Limit Orders:** Implement an order book and allow users to place limit orders (to be used along with the LS-LMSR automated market maker).
