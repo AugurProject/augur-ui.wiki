@@ -4,7 +4,6 @@
 
 ### In Progress
 - **Tutorial:** Interactively walk new users through what's possible on the platform.
-- **Limit Orders:** Implement an order book and allow users to place limit orders (to be used along with the LS-LMSR automated market maker).
 
 ### Complete
 - **Client Automated Testing:** Unit + integration tests in the client.
@@ -20,3 +19,4 @@
 - **Market Metadata:** Due to cost of on-chain data, some of a market's less critical data will be stored off-chain (on IPFS). Presently, this includes related resource URLs, a more detailed description, and an image.
 - **User Documentation:** Documentation is at [docs.augur.net](http://docs.augur.net).
 - **Holdings Improvements:** At-a-glance improvement to a user's holdings such as profit/loss, buy price, etc.
+- **Limit Orders:** Implement an order book and allow users to place limit orders (to be used along with the LS-LMSR automated market maker).
