@@ -2,10 +2,6 @@
 
 *Note: updated info can be found on the [Beta milestone page](https://github.com/AugurProject/augur/milestones/Beta)!*
 
-### In-Progress
-
-- **Visual Overhaul:** The alpha was ugly and clunky.  The beta won't be!  We're doing a total overhaul of the front-end's look-and-feel for the beta.  Status: the first-pass overhaul is complete on all components except the Reporting component.
-
 ### Complete
 - **Client Automated Testing:** Unit + integration tests in the client.
 - **Categorical Markets:** Multiple-choice markets (e.g., "Who will win the 2016 U.S. Presidential election?")
@@ -23,3 +19,4 @@
 - **Stop Orders:** Implement an order book and allow users to place stop orders (to be used along with the LS-LMSR automated market maker).
 - **Limit Orders:** Implement an order book and allow users to place limit orders (to be used along with the LS-LMSR automated market maker).
 - **Tutorial:** Interactively walk new users through what's possible on the platform.
+- **Visual Overhaul:** The alpha was ugly and clunky.  The beta won't be!  We're doing a total overhaul of the front-end's look-and-feel for the beta.  Status: the first-pass overhaul is complete on all components except the Reporting component.
