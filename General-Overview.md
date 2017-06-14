@@ -1,6 +1,16 @@
-## General Overview
+1. [What is Augur?](#heading-1.1)
+2. What moving parts does Augur consist of?
+3. Whats the status of Augur?
+4. What is the launch plan for Augur?
+5. What's going on with reporting during the beta?
+6. Does Augur plan to support additional login methods (ex: hardware wallets)?
+7. What about legal and regulatory issues involving prediction markets?
+8. How will Augur raise additional capital?
+9. Is Augur hiring?
+10. How can I contact Augur / the Forecast Foundation?
+
 	
-**Q: What is Augur?**
+<a id="heading-1.1"/> **Q: What is Augur?**
 	
 A: Augur is a decentralized prediction market platform built on Ethereum. Users purchase shares in the outcomes of any event, resulting in a stunningly accurate forecast percentage of such event. Users can also create their own markets for the outcome of any event occurring.
 	
