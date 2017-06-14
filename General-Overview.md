@@ -9,6 +9,7 @@
 9. Is Augur hiring?
 10. How can I contact Augur / the Forecast Foundation?
 
+----------------------------
 	
 <a id="heading-1.1"/> **Q: What is Augur?**
 	
