@@ -1,1 +1,0 @@
-[Augur Docs / API](http://docs.augur.net/)
