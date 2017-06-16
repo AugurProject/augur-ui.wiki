@@ -17,11 +17,11 @@ General overview question and answers for the Augur Project.
 	
 <a id="heading-1.1"/> **Q: What is Augur?**
 	
-A: Augur is a decentralized prediction market platform built on Ethereum. Users purchase shares in the outcomes of any event, resulting in a stunningly accurate forecast percentage of such event. Users can also create their own markets for the outcome of any event occurring.
+A: Augur is a decentralized prediction market platform built on Ethereum. Users purchase shares in the outcomes of any event, resulting in a stunningly accurate forecast percentage of such outcome occurring. Users can also create their own markets for the outcome of any event.
 	
 <a id="heading-1.2"/> **Q: What moving parts does Augur consist of?**
 	
-A: Augur Core is the Ethereum smart contracts, Augur is the main reference client, and AugurJS is the Javascript API. These are open source and maintained by the Forecast Foundation. 
+A: [Augur Core](https://github.com/AugurProject/augur-core) is the Ethereum smart contracts, [Augur](https://github.com/AugurProject/augur) is the main reference client, and [AugurJS](https://github.com/AugurProject/augur.js) is the Javascript API. These are open source and maintained by the Forecast Foundation. 
 	
 <a id="heading-1.3"/> **Q: What is the status of Augur?**
 	
@@ -33,11 +33,11 @@ A: Augur will initially launch with a single bug bounty market, and move towards
 	
 <a id="heading-1.5"/> **Q: What's going on with reporting during the beta?**
 	
-A: Reporting cycles are run in 48 hour cycles during the beta for increased testing. The reoccurring time of reporting frequently changes due to resetting of our private chain.  
+A: Reporting is run in 48 hour cycles during the beta for increased testing. The reoccurring time of reporting frequently changes due to resetting of our private chain.  
 	
 <a id="heading-1.6"/> **Q: Does Augur plan to support additional login methods?**
 	
-A: Yes, Augur plans on supporting the Augur loginID, AirBitz, and Ledgers in its full release. 
+A: Yes, Augur plans on supporting the Augur loginID, AirBitz, Ledgers and Trezors in its full release. 
 	
 <a id="heading-1.7"/> **Q: What about legal and regulatory issues involving prediction markets?**
 	
