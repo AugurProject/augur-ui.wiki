@@ -19,9 +19,14 @@ Reputation token (REP) questions and answers for the Augur Project.
 
 A: Reputation is the token behind Augur, and can be thought of as the “score” of an individual participant within Augur. Reputation is not an investment, but rather a tool necessary to make Augur work. The vast majority of Augur participants will never hold, see, or need to use Reputation. It is used as a crypto-economic bond for reporters to properly incentivize accurate reporting. 
 
+----------------------------
+
+
 <a id="heading-1.2"/> **Q: Where can I purchase REP?**
 
 A: REP is available on many crypto markets, such as [Poloniex](poloniex.com), [Kraken](kraken.com) and [ShapeShift](shapeshift.com). 
+
+----------------------------
 
 <a id="heading-1.3"/> **Q: Do I need REP to participate in Augur?**
 
