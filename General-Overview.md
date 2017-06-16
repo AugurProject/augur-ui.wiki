@@ -1,4 +1,4 @@
-General overview question and answers for the Augur Project.
+General overview questions and answers for the Augur Project.
 
 ----------------------------
 
